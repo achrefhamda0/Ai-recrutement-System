@@ -1,0 +1,26 @@
+[
+    {
+        "cin": "09725660",
+        "name": "Achref",
+        "age": 24,
+        "email": "Achref@gmail.com",
+        "skills": "Python NodeJs Ai ",
+        "experience": 2
+    },
+    {
+        "cin": "09125661",
+        "name": "Ahmed",
+        "age": 22,
+        "email": "ahmed@gmail.com",
+        "skills": "NodeJs Java ",
+        "experience": 1
+    },
+    {
+        "cin": "09526733",
+        "name": "Ahlem ",
+        "age": 24,
+        "email": "ahlem@gmail.com",
+        "skills": "java phyton",
+        "experience": 2
+    }
+]
